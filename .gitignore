@@ -1,0 +1,130 @@
+# ==========================
+# 🧠 TestCoach Gitignore
+# ==========================
+
+# ─────────── Go ───────────
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.log
+*.coverprofile
+coverage.out
+coverage.txt
+profile.cov
+go.sum
+vendor/
+bin/
+dist/
+tmp/
+.cache/
+*.tmp
+
+# ─────────── Node (para runners/skeletons) ───────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+.npm/
+.cache/
+coverage/
+*.lcov
+
+# ─────────── Python (para futuros runners) ───────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.eggs/
+*.pyo
+*.pyd
+*.pdb
+.pytest_cache/
+.env/
+.venv/
+venv/
+build/
+dist/
+
+# ─────────── PHP (para Pest/PHPUnit skeletons) ───────────
+vendor/
+composer.lock
+.phpunit.result.cache
+coverage.xml
+.cache/
+
+# ─────────── IDE / Editor ───────────
+# VSCode
+.vscode/
+.history/
+# JetBrains (GoLand, PhpStorm, PyCharm, WebStorm)
+.idea/
+*.iml
+# Sublime
+*.sublime-workspace
+*.sublime-project
+# Others
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─────────── Env / Secrets ───────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.crt
+*.cert
+*.p12
+*.enc
+
+# ─────────── OS / Misc ───────────
+*.swp
+*.swo
+*~
+*.bak
+*.old
+*.orig
+*.rej
+*.tmp
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# ─────────── CI / Reports ───────────
+testcoach_result.json
+testcoach_report.md
+report.json
+report.md
+logs/
+artifacts/
+coverage-report/
+lcov-report/
+
+# ─────────── Docker / Containers ───────────
+.docker/
+docker-compose.override.yml
+*.tar
+*.img
+*.pid
+
+# ─────────── Binary Releases ───────────
+release/
+build/
+dist/
+*.zip
+*.tar.gz
+*.tgz
+
+# ─────────── Local Testing ───────────
+scratch/
+sandbox/
+.local/
+testdata/tmp/

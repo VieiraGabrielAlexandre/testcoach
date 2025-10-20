@@ -1,0 +1,15 @@
+name: TestCoach
+on: [push, pull_request]
+jobs:
+  testcoach:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with: { go-version: '1.22' }
+      - name: Build tc
+        run: |
+          go build -o tc ./cmd/tc
+          echo "::add-path::$(pwd)"
+      - name: Run tests via TestCoach
+        run: ./tc run --ci --json > testcoach_result.json

@@ -1,0 +1,6 @@
+project: demo
+targets:
+  - name: unit
+    runner: go
+    cmd: ["go", "test", "./...", "-coverprofile=coverage.out"]
+    coverage_min: 70
